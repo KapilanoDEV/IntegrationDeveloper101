@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [This is Introduction to Integration Development](#this-is-introduction-to-integration-development)
+- [Salesforce DX Project: Next Steps](#salesforce-dx-project-next-steps)
+  - [How Do You Plan to Deploy Your Changes?](#how-do-you-plan-to-deploy-your-changes)
+  - [Configure Your Salesforce DX Project](#configure-your-salesforce-dx-project)
+  - [Read All About It](#read-all-about-it)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+# This is Introduction to Integration Development
+
+Check out [Integration Developer 101](https://courses.cloudcodeacademy.com/products/integration-developer-101/categories/2157791082) for comprehensive learning resources.
+
+
 # Salesforce DX Project: Next Steps
 
 Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
